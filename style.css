@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --base-color: #CEC4BA;
+    --text-color: #000000;
+    --color-1: #5D6274;
+    --color-2: #5F5144;
+    --color-white: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-family: Raleway;
+    color: var(--text-color);
+}
+
+/* Prevent horizontal scrolling and disable horizontal touch panning */
+html, body {
+    overflow-x: hidden;
+    touch-action: pan-y;
+}
+
+body {
+    padding: 1em;
+    background-color: var(--color-white);
+}
+
+h1, h2, h3 {
+    font-family: Kanit;
+}
+
+nav {
+    margin: 1em auto 3em auto;
+    width: min(1000px, 100%);
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    gap: 2em;
+}
+
+nav li:first-child {
+    margin-right: auto;
+    font-family: Kanit;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+header, section {
+    margin: 2em auto;
+    width: min(75em, 100%);
+    background-color: var(--base-color);
+    padding: min(2em, 15%);
+    border-radius: 1em;
+}
+
+img {
+    border-radius: 1em;
+}
+
