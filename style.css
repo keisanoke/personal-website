@@ -316,6 +316,30 @@ body {
   line-height: 1.6;
 }
 
+/* Contact list styles (append near About / Projects rules) */
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 6px 0 0 0;
+  display: grid;
+  gap: 18px;
+  max-width: var(--measure);
+}
+.contact-item {
+  padding: 16px;
+  background: rgba(255,255,255,var(--panel-alpha));
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(15,15,15,0.05);
+  border-radius: 10px;
+}
+.contact-item a {
+  color: var(--text-color);
+  text-decoration: none;
+  font-weight: 600;
+}
+.contact-item a:hover { text-decoration: underline; }
+
 /* responsive: stack columns on small screens */
 @media (max-width: 880px) {
   .hero { grid-template-columns: 1fr; padding: 40px 0; }
