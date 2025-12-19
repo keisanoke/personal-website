@@ -1,29 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sima Guluzada</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sima Guluzada</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <nav>
-            <ul>
-                <li><a href="index.html">Sima Guluzada</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="contact.html">Contact Me</a></li>
-            </ul>
-        </nav>
-        <div class="flex-container">
-            <img height="400px" width="300px" src="images/profile.jpg">
-            <div class="text-container">
-                <h1>Welcome! I'm Sima</h1>
-                <p>I'm an ADA Univercity student and my major is computer science. I'm interested in technology, creativity and art! This website is my personal portfolio created as part of the SITE 1101 course.</p>
-            </div>
-        </div>
-    </header>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Sima Guluzada</a>
+      <nav class="main-nav">
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
 
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <h1 class="name">Hi — I’m Sima</h1>
+        <p class="subtitle">ADA University CS student — interested in technology, creativity & art. This is my portfolio.</p>
+        <p class="hero-links">
+          <a class="btn" href="projects.html">View Projects</a>
+          <a class="muted" href="about.html">About</a>
+        </p>
+      </div>
+      <div class="hero-right">
+        <img src="images/profile.jpg" alt="Sima" class="profile" />
+      </div>
+    </section>
+
+    <section class="projects-preview">
+      <h2>Selected Projects</h2>
+      <div class="grid">
+        <a class="card" href="https://youtu.be/GECueCHnNd4?si=zGS9mVznB0nOoZuh" target="_blank" rel="noopener noreferrer">Project 1 — How Hardware Works?</a>
+        <a class="card" href="https://youtu.be/kgtSpJUXRSQ?si=Oa3NGh7mQwjsdE0L" target="_blank" rel="noopener noreferrer">Project 2 — Hour Of Code</a>
+      </div>
+      <p class="see-all"><a href="projects.html">See all projects →</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Sima Guluzada</small>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
